@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sample weekly seller report | Michael McNamara</title>
+<meta name="description" content="A sample of the weekly report a seller receives, with example numbers.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a navy strip from Michael on top, then the report itself as a single narrow sheet on a warm page, the way a seller reads it on a phone. */
+:root{--navy:#0C0F24;--slate:#506CAA;--frost:#D3DAE9;--ink:#1d2033;--moss:#686672;--line:#E6E3DD;--paper:#F4F1EC;--amber:#B5652A;
+--display:"Cormorant Garamond",Georgia,serif;--body:"Manrope","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1rem;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--slate);text-underline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+.strip{background:var(--navy);color:#fff}
+.strip div{max-width:720px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;font-size:.92rem}
+.strip a{color:#fff;font-weight:600}
+.strip span{color:var(--frost)}
+.sheet{max-width:680px;margin:clamp(16px,4vw,40px) auto;background:#fff;border-radius:6px;box-shadow:0 20px 50px rgba(40,30,20,.12);overflow:hidden}
+.pad{padding:clamp(20px,5vw,40px)}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.brand b{font-family:var(--display);font-weight:600;font-size:1rem;letter-spacing:.14em;text-transform:uppercase}
+.tag{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amber);border:1px solid #E3B48D;border-radius:3px;padding:3px 8px;white-space:nowrap}
+.kick{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--slate);font-weight:700;margin:0 0 6px}
+h1{font-size:clamp(2rem,6vw,2.7rem)}
+.sub{color:var(--moss);margin:6px 0 0}
+.photo{display:block;width:100%;height:auto}
+.note{font-family:var(--display);font-size:clamp(1.25rem,3.6vw,1.5rem);line-height:1.4;margin:0}
+.sig{color:var(--moss);font-size:.92rem;margin:10px 0 0}
+section{padding-top:28px;margin-top:28px;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;margin-bottom:4px}
+.src{color:var(--moss);font-size:.86rem;margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+@media (min-width:560px){.stats.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stats li{background:var(--paper);border-radius:6px;padding:14px 14px 12px}
+.stats b{display:block;font-family:var(--display);font-weight:600;font-size:2.1rem;line-height:1}
+.stats span{display:block;font-size:.84rem;color:var(--moss);margin-top:4px}
+.stats em{display:block;font-style:normal;font-size:.78rem;color:var(--slate);font-weight:600;margin-top:2px}
+.bars{margin:0;padding:0;list-style:none}
+.bars li{display:grid;grid-template-columns:minmax(0,9.5rem) minmax(0,1fr) 2.6rem;gap:10px;align-items:center;font-size:.92rem;padding:6px 0}
+.bars i{display:block;height:8px;border-radius:4px;background:var(--slate)}
+.bars em{font-style:normal;color:var(--moss);text-align:right}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:7px 0 7px 22px;font-size:.98rem}
+.list li:before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--slate)}
+.list.next li:before{background:transparent;border:1.5px solid var(--slate)}
+.fine{font-size:.82rem;color:var(--moss);margin:26px 0 0}
+.after{max-width:680px;margin:0 auto clamp(32px,6vw,64px);padding:0 20px;text-align:center}
+.after h2{font-size:clamp(1.7rem,5vw,2.2rem);margin-bottom:8px}
+.after p{color:var(--moss);margin:0 0 18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--slate);color:#fff}
+</style>
+</head>
+<body>
+<div class="strip"><div><span>A sample of the report your seller gets every week.</span><a href="/agents/">Back to For agents</a></div></div>
+
+<main>
+<article class="sheet">
+  <div class="pad" style="padding-bottom:22px">
+    <div class="brand"><b>Jordan Avery Homes</b><span class="tag">Sample report</span></div>
+    <p class="kick">Week 2</p>
+    <h1>The Brentwood Hills Estate</h1>
+    <p class="sub">Your weekly report from Jordan</p>
+  </div>
+  <img class="photo" src="home.webp" width="1400" height="933" alt="The front of a modern two-story house at dusk">
+  <div class="pad">
+    <p class="note">Two weeks in, your home is getting steady attention. We have two second showings this Saturday, and most questions have been about the roof deck and the pool. Here is everything from this week.</p>
+    <p class="sig">Jordan Avery</p>
+
+    <section>
+      <h2>On your home's website</h2>
+      <p class="src">Counted automatically, since launch.</p>
+      <ul class="stats four">
+        <li><b>1,284</b><span>Visits</span><em>512 this week</em></li>
+        <li><b>11</b><span>Inquiries</span><em>4 this week</em></li>
+        <li><b>4</b><span>Showing requests</span><em>2 this week</em></li>
+        <li><b>23</b><span>Open house sign-ins</span><em>Sunday</em></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Where those visits came from</h2>
+      <p class="src">Each link is tracked on its own, so we can see what brings people in.</p>
+      <ul class="bars">
+        <li>MLS and home search<i style="width:92%"></i><em>46%</em></li>
+        <li>Instagram<i style="width:44%"></i><em>22%</em></li>
+        <li>QR code and direct<i style="width:36%"></i><em>18%</em></li>
+        <li>Email<i style="width:28%"></i><em>14%</em></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Around the web</h2>
+      <p class="src">Added by Jordan from each site this week.</p>
+      <ul class="stats">
+        <li><b>2,410</b><span>Views on Zillow</span><em>61 saves</em></li>
+        <li><b>1,130</b><span>Views on Realtor.com</span><em>18 saves</em></li>
+        <li><b>3,900</b><span>People reached on Instagram</span><em>2 posts</em></li>
+        <li><b>312</b><span>Email opens</span><em>Sent to 540 people</em></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What I did this week</h2>
+      <ul class="list">
+        <li>Held the open house on Sunday, with 23 sign-ins.</li>
+        <li>Posted the pool and the living room on Instagram and Facebook.</li>
+        <li>Emailed my sphere and local agents about the home.</li>
+        <li>Followed up with all four showing requests.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What's next</h2>
+      <ul class="list next">
+        <li>Two second showings on Saturday.</li>
+        <li>A twilight post of the roof deck on Thursday.</li>
+        <li>A call with you on Monday to talk through feedback and price.</li>
+      </ul>
+    </section>
+
+    <p class="fine">This is a sample with example numbers. In a real report, the website numbers are counted automatically and the agent adds the rest.</p>
+  </div>
+</article>
+
+<div class="after">
+  <h2>Your sellers are never left wondering.</h2>
+  <p>This goes to your seller every week, in your name.</p>
+  <a class="btn" href="/agents/#contact">Let's talk about yours</a>
+</div>
+</main>
+</body>
+</html>
