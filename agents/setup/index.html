@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0C0F24">
+<title>More time with people | Michael McNamara</title>
+<meta name="description" content="For real estate agents: we take stock of how you work, simplify it, and put AI to work only where it gives you time back.">
+<meta property="og:title" content="More time with people. Less of everything else.">
+<meta property="og:description" content="We take stock of how you work, simplify it, and put AI to work where it earns its place.">
+<meta property="og:image" content="https://michaelandrewmcnamara.com/agents/listing-site.webp">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+:root{--navy:#0C0F24;--slate:#506CAA;--frost:#D3DAE9;--white:#fff;--moss:#686672;--line:#E6E8EE;--display:"Cormorant Garamond",Georgia,serif;--body:"Manrope","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--navy);color:var(--white);font-family:var(--body);-webkit-font-smoothing:antialiased}
+.wrap{max-width:560px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 22px 40px;min-height:100svh;display:flex;flex-direction:column}
+.brand{font-family:var(--display);font-size:1.3rem;color:var(--frost);text-decoration:none}
+.kicker{margin-top:28px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--frost)}
+h1{font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,9vw,3.2rem);line-height:1.04;margin:10px 0 14px;text-wrap:balance}
+.sub{color:rgba(255,255,255,.82);font-size:1.08rem;line-height:1.55;margin:0}
+.shot{margin:22px 0 6px;border-radius:8px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.shot img{display:block;width:100%;height:auto}
+.card{margin-top:22px;background:var(--white);color:var(--navy);border-radius:12px;padding:24px 22px}
+.bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:20px}
+.bar i{display:block;height:100%;width:0;background:var(--slate);transition:width .3s}
+.step{display:none}
+.step.on{display:block;animation:in .25s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.q{font-family:var(--display);font-weight:600;font-size:1.75rem;line-height:1.15;margin:0 0 16px}
+.hint{color:var(--moss);font-size:.92rem;margin:-8px 0 14px}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:inherit;font-size:1.08rem;padding:14px 14px;border:1.5px solid #C9CFDD;border-radius:8px;color:var(--navy);background:#fff;margin-bottom:10px}
+input:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 3px rgba(80,108,170,.18)}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{font:inherit;font-size:1.05rem;text-align:left;padding:14px 16px;border:1.5px solid #C9CFDD;border-radius:8px;background:#fff;color:var(--navy);cursor:pointer}
+.opt:hover,.opt.sel{border-color:var(--slate);background:#F2F5FB}
+.go{margin-top:8px;width:100%;font:inherit;font-weight:700;font-size:1.05rem;padding:15px;border:0;border-radius:8px;background:var(--slate);color:#fff;cursor:pointer}
+.go:hover{background:var(--navy)}
+.go:disabled{opacity:.5;cursor:default}
+.back{background:none;border:0;color:var(--moss);font:inherit;font-size:.92rem;margin-top:12px;cursor:pointer;padding:4px 0}
+.err{color:#B3261E;font-size:.9rem;min-height:1.2em}
+.done .q{margin-bottom:10px}
+.done p{color:var(--moss);line-height:1.55;margin:0 0 8px}
+.how{margin:22px 0 0;padding:0;list-style:none;counter-reset:n}
+.how li{position:relative;padding:0 0 14px 38px;color:rgba(255,255,255,.86);line-height:1.5}
+.how li::before{counter-increment:n;content:counter(n);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--frost);color:var(--frost);font-size:.82rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.how b{color:#fff}
+.price{margin:10px 0 0;padding:16px 18px;border:1.5px solid rgba(211,218,233,.35);border-radius:10px}
+.price strong{font-family:var(--display);font-weight:600;font-size:1.9rem;display:block;line-height:1.1}
+.price span{color:rgba(255,255,255,.8);font-size:.98rem;line-height:1.5}
+h2{font-family:var(--display);font-weight:500;font-size:1.7rem;margin:30px 0 6px}
+.ex{margin:0;padding:0 0 0 18px;color:rgba(255,255,255,.86);line-height:1.6}
+.note{color:rgba(255,255,255,.7);font-size:.95rem;line-height:1.55;margin:12px 0 0}
+textarea{width:100%;font:inherit;font-size:1.05rem;padding:14px;border:1.5px solid #C9CFDD;border-radius:8px;color:var(--navy);background:#fff;margin-bottom:10px;min-height:96px;resize:vertical}
+textarea:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 3px rgba(80,108,170,.18)}
+.opt.sel::after{content:"\2713";float:right;color:var(--slate);font-weight:700}
+.hp{position:absolute;left:-9999px}
+.foot{margin-top:auto;padding-top:28px;font-size:.82rem;color:rgba(211,218,233,.7)}
+.foot a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="/agents/">Michael McNamara</a>
+  <div class="kicker">Real estate agents</div>
+  <h1>More time with people. Less of everything else.</h1>
+  <p class="sub">This business starts with people: finding them, talking with them, staying in touch. We take stock of how you work, simplify it, and put AI to work so more of your day goes there.</p>
+
+  <ol class="how">
+    <li><b>You take stock. Free.</b> A few questions about where your time goes, what you keep putting off, and what you already pay for.</li>
+    <li><b>I send you a plan. Free.</b> One page: what to simplify, what to stop paying for, and what to set up. It's yours either way.</li>
+    <li><b>We build it together.</b> If you want it built, we do it in one working session over Zoom, in your own accounts, connected to the tools you already use.</li>
+    <li><b>We tune it two weeks later.</b> After you've used it for real, we fix what didn't stick and add the next piece.</li>
+  </ol>
+
+  <div class="price">
+    <strong>The check and the plan are free.</strong>
+    <span>The working session and the follow-up are $1,250, one time. The first five agents who book by December 31 pay $1,000. Everything we build is yours to keep and use on your own.</span>
+  </div>
+
+  <h2>What we might set up</h2>
+  <ul class="ex">
+    <li>A short list each morning of who to reach out to, and why</li>
+    <li>Follow-ups drafted for new leads, in your voice</li>
+    <li>Check-ins drafted for past clients and the people you know</li>
+    <li>A note added to a contact in your CRM when you say it</li>
+    <li>Your inbox sorted, with replies drafted</li>
+    <li>Your prep for a listing appointment, when one comes</li>
+    <li>The weekly update for your seller, drafted</li>
+  </ul>
+  <p class="note">We set up the ones your plan calls for. I can't promise leads; what I can do is clear the way for the work that brings them. Sometimes the answer is a simpler process, or one less subscription. You approve what goes out. I can't promise every tool connects. Where one doesn't, we set up a simple copy and paste. If what we agreed on isn't set up and working in your accounts, I keep working until it is.</p>
+  <p class="note">I've worked with real estate agents for 20 years and photographed more than ten thousand homes for them.</p>
+
+  <form class="card" name="ai-setup" method="POST" data-netlify="true" netlify-honeypot="company_url" novalidate>
+    <input type="hidden" name="form-name" value="ai-setup">
+    <p class="hp"><label>Leave this empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+    <input type="hidden" name="support">
+    <input type="hidden" name="ai">
+    <div class="bar"><i id="bar"></i></div>
+
+    <div class="step on">
+      <p class="q">What's your name?</p>
+      <input type="text" name="name" autocomplete="name" placeholder="First and last name" required>
+      <div class="err"></div>
+      <button type="button" class="go" data-next>Next</button>
+    </div>
+
+    <div class="step">
+      <p class="q">What's the best number to text you?</p>
+      <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="(603) 555-0123" required>
+      <div class="err"></div>
+      <button type="button" class="go" data-next>Next</button>
+      <button type="button" class="back" data-back>Back</button>
+    </div>
+
+    <div class="step">
+      <p class="q">And your email?</p>
+      <input type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+      <div class="err"></div>
+      <button type="button" class="go" data-next>Next</button>
+      <button type="button" class="back" data-back>Back</button>
+    </div>
+
+    <div class="step">
+      <p class="q">Where could you use support?</p>
+      <p class="hint">Pick as many as you like.</p>
+      <div class="opts" data-multi="support">
+        <button type="button" class="opt">Finding new clients</button>
+        <button type="button" class="opt">Organizing my business</button>
+        <button type="button" class="opt">Managing my time</button>
+        <button type="button" class="opt">Following up with clients</button>
+        <button type="button" class="opt">Planning my marketing</button>
+        <button type="button" class="opt">Repetitive tasks</button>
+        <button type="button" class="opt">Getting and running listings</button>
+      </div>
+      <div class="err"></div>
+      <button type="button" class="go" data-next>Next</button>
+      <button type="button" class="back" data-back>Back</button>
+    </div>
+
+    <div class="step">
+      <p class="q">What task do you keep putting off?</p>
+      <p class="hint">If you had an assistant, what would you hand them first?</p>
+      <textarea name="task" required></textarea>
+      <div class="err"></div>
+      <button type="button" class="go" data-next>Next</button>
+      <button type="button" class="back" data-back>Back</button>
+    </div>
+
+    <div class="step">
+      <p class="q">What tools do you already use or pay for?</p>
+      <p class="hint">Your CRM, email, calendar, and anything else. Leave out any passwords.</p>
+      <textarea name="tools" required></textarea>
+      <div class="err"></div>
+      <button type="button" class="go" data-next>Next</button>
+      <button type="button" class="back" data-back>Back</button>
+    </div>
+
+    <div class="step">
+      <p class="q">Which AI do you use now?</p>
+      <div class="opts" data-pick="ai" data-submit>
+        <button type="button" class="opt">ChatGPT</button>
+        <button type="button" class="opt">Claude</button>
+        <button type="button" class="opt">Another one</button>
+        <button type="button" class="opt">None yet</button>
+      </div>
+      <div class="err"></div>
+      <button type="button" class="back" data-back>Back</button>
+    </div>
+
+    <div class="step done">
+      <p class="q" id="thanks">Thank you.</p>
+      <p>I'll read your answers and send your plan. It's free and it's yours to keep. If you want it built, I'll text you a time for the working session.</p>
+      <p>Michael · <a href="tel:+13105695557">310-569-5557</a></p>
+    </div>
+  </form>
+
+  <p class="foot">Michael McNamara · <a href="/agents/">See what else I build</a></p>
+</div>
+<script>
+(function(){
+  var f=document.querySelector('form'),steps=[].slice.call(f.querySelectorAll('.step')),i=0,bar=document.getElementById('bar');
+  function show(n){steps[i].classList.remove('on');i=n;steps[i].classList.add('on');bar.style.width=(i/(steps.length-1)*100)+'%';var x=steps[i].querySelector('input,textarea');if(x&&window.innerWidth>700)x.focus();}
+  function ok(s){var bad=null,msg='';s.querySelectorAll('input[required],textarea[required]').forEach(function(x){var v=x.value.trim();if(!bad&&(!v||(x.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v))||(x.type==='tel'&&v.replace(/\D/g,'').length<10)))bad=x;});
+    if(bad)msg=bad.type==='email'?'Please check your email.':bad.type==='tel'?'Please check your number.':'Please fill this in.';
+    var m=s.querySelector('[data-multi]');if(!bad&&m&&!f.elements[m.getAttribute('data-multi')].value)msg='Please pick at least one.';
+    var e=s.querySelector('.err');if(e)e.textContent=msg;if(bad)bad.focus();return !msg;}
+  f.addEventListener('click',function(ev){var b=ev.target.closest('button');if(!b)return;
+    if(b.hasAttribute('data-next')){if(ok(steps[i]))show(i+1);}
+    else if(b.hasAttribute('data-back')){show(i-1);}
+    else if(b.classList.contains('opt')){var g=b.parentNode;
+      if(g.hasAttribute('data-multi')){b.classList.toggle('sel');f.elements[g.getAttribute('data-multi')].value=[].slice.call(g.querySelectorAll('.opt.sel')).map(function(o){return o.textContent;}).join(', ');return;}
+      g.querySelectorAll('.opt').forEach(function(o){o.classList.toggle('sel',o===b);});f.elements[g.getAttribute('data-pick')].value=b.textContent;
+      if(g.hasAttribute('data-submit'))send(); else setTimeout(function(){show(i+1);},150);}
+  });
+  f.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){ev.preventDefault();var n=steps[i].querySelector('[data-next]');if(n)n.click();}});
+  var sending=false;
+  function send(){if(sending)return;sending=true;var e=steps[i].querySelector('.err');
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+    .then(function(r){if(!r.ok)throw 0;var first=(f.elements.name.value.trim().split(/\s+/)[0]||'');document.getElementById('thanks').textContent='Thank you'+(first?', '+first:'')+'.';show(steps.length-1);})
+    .catch(function(){sending=false;if(e)e.textContent='That didn\u2019t go through. Please try again, or text me at 310-569-5557.';});}
+})();
+</script>
+</body>
+</html>
