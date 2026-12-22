@@ -26,6 +26,7 @@ h1{font-family:var(--display);font-weight:500;font-size:clamp(2.3rem,9vw,3.2rem)
 .shot{margin:22px 0 6px;border-radius:8px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .shot img{display:block;width:100%;height:auto}
 .card{margin-top:22px;background:var(--white);color:var(--navy);border-radius:12px;padding:24px 22px}
+.label{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1;color:var(--slate);margin:0 0 14px}
 .bar{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:20px}
 .bar i{display:block;height:100%;width:0;background:var(--slate);transition:width .3s}
 .step{display:none}
@@ -100,6 +101,7 @@ textarea:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 3px rgba(
     <p class="hp"><label>Leave this empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
     <input type="hidden" name="support">
     <input type="hidden" name="ai">
+    <p class="label">ThisHouse</p>
     <div class="bar"><i id="bar"></i></div>
 
     <div class="step on">
@@ -175,11 +177,11 @@ textarea:focus{outline:none;border-color:var(--slate);box-shadow:0 0 0 3px rgba(
     <div class="step done">
       <p class="q" id="thanks">Thank you.</p>
       <p>I'll read your answers and send your plan. It's free and it's yours to keep. If you want it built, I'll text you a time for the working session.</p>
-      <p>Michael · <a href="tel:+13105695557">310-569-5557</a></p>
+      <p>Michael McNamara, ThisHouse · <a href="tel:+13105695557" style="white-space:nowrap">310-569-5557</a></p>
     </div>
   </form>
 
-  <p class="foot">Michael McNamara · <a href="/agents/">See what else I build</a></p>
+  <p class="foot">Michael McNamara · ThisHouse · <a href="/agents/">See what else I build</a></p>
 </div>
 <script>
 (function(){
