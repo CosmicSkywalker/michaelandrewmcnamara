@@ -8,15 +8,15 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0C0F24">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Websites and marketing for agents, by Michael McNamara">
-<meta property="og:description" content="Build a better business, not just a better website. Your website, listings and presence everywhere sellers look, built around how you work.">
-<meta property="og:image" content="https://michaelandrewmcnamara.com/agents/listing-site.webp">
+<meta property="og:title" content="For real estate agents, by Michael McNamara">
+<meta property="og:description" content="Run your business the way you always pictured it. I learn how you work, find where it gets stuck and build what gets it moving.">
+<meta property="og:image" content="https://michaelandrewmcnamara.com/agents/agent-home.webp">
 <meta property="og:url" content="https://michaelandrewmcnamara.com/agents/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>Websites and Marketing for Real Estate Agents | Michael McNamara</title>
-<meta name="description" content="Michael McNamara designs websites and listing marketing for real estate agents: your site, a site for every listing, a listing appointment kit and a weekly seller report.">
+<title>Workflow, Marketing and AI for Real Estate Agents | Michael McNamara</title>
+<meta name="description" content="Michael McNamara helps real estate agents find where their business gets stuck and build what gets it moving: workflow, follow-up, websites, listing marketing and AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap">
@@ -164,6 +164,18 @@ section{scroll-margin-top:72px}
 .ag-steps span{font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--slate)}
 .ag-steps h3{font-size:1.6rem;color:var(--navy)}
 .ag-steps p{color:var(--navy);opacity:.8}
+.ag-race h2{color:var(--navy)}
+.ag-race .ag-lede{color:var(--navy);opacity:.8;max-width:62ch}
+.ag-race .ag-steps span{font-size:4.6rem;line-height:.9}
+.ag-race .ag-steps h3{font-size:1.9rem}
+.ag-race .ag-steps p+p{font-size:1rem;opacity:.72;padding-top:12px;margin-top:4px;border-top:1px solid rgba(80,108,170,.35)}
+.ag-race .ag-turn{max-width:34ch}
+@media (min-width:861px){.ag-race .ag-steps{grid-template-rows:repeat(4,auto);row-gap:8px}.ag-race .ag-steps li{display:grid;grid-row:span 4;grid-template-rows:subgrid;gap:8px}}
+@media (max-width:520px){.ag-race .ag-steps{gap:44px}}
+.ag-kit .ag-row{margin:clamp(40px,6vw,72px) 0 0}
+.ag-kit .ag-row img{margin-top:0;border:0;border-radius:8px}
+.ag-row p{color:var(--moss)}
+.ag-row .ag-kit-link{margin-top:22px}
 .contact .mail+.mail{margin-top:-8px}
 @media (max-width:560px){.ag-nav-x{display:none}}
 </style>
@@ -172,7 +184,7 @@ section{scroll-margin-top:72px}
 <header class="site-head">
   <div class="wrap">
     <a class="brand" href="/">Michael McNamara</a>
-    <nav aria-label="Sections"><ul class="nav"><li class="ag-nav-x"><a href="#build">What I build</a></li><li class="ag-nav-x"><a href="#how">How it works</a></li><li><a href="#contact">Talk</a></li></ul></nav>
+    <nav aria-label="Sections"><ul class="nav"><li class="ag-nav-x"><a href="#stuck">Where I start</a></li><li class="ag-nav-x"><a href="#day">What I build</a></li><li class="ag-nav-x"><a href="#how">How it works</a></li><li><a href="#contact">Talk</a></li></ul></nav>
   </div>
 </header>
 
@@ -181,17 +193,17 @@ section{scroll-margin-top:72px}
     <div class="wrap ag-hero-grid">
       <div class="ag-hero-text">
         <span class="label ag-kicker">For agents</span>
-        <h1 id="ag-h">Show sellers what working with you looks like.</h1>
-        <p class="sub">Don't just tell them how you'll market their home. Show them: your past listings, your plan for their house and the report they'll get every week. I build it all around how you work.</p>
+        <h1 id="ag-h">Run your business the way you always pictured it.</h1>
+        <p class="sub">You know who to call today. Every listing goes out looking the way it should. People see the same you everywhere they look. And more of your day goes to the people you got into this for.</p>
+        <p class="sub">I learn how you work, find where it gets stuck and build what gets it moving.</p>
         <div class="actions">
-          <a class="btn btn-solid" href="https://thishouse.io/try">Try it with a listing</a>
-          <a class="btn btn-line" href="/agents/sample-report/">See a sample seller report</a>
+          <a class="btn btn-solid" href="https://thishouse.io/how-you-work">Tell me how you work</a>
+          <a class="btn btn-line" href="#day">See what I build</a>
         </div>
-        <p class="ag-by">Built for you by Michael McNamara.</p>
       </div>
-      <figure class="ag-shots" aria-label="A listing website on a computer and a phone">
-        <img class="ag-desk" src="listing-site.webp" width="1600" height="1000" alt="A listing website for a modern estate in the Brentwood hills of Los Angeles, with the price and details over a photo of the front of the house at dusk">
-        <img class="ag-phone" src="listing-phone.webp" width="600" height="1298" alt="The same listing website on a phone">
+      <figure class="ag-shots" aria-label="An agent's website on a computer, and their day on a phone">
+        <img class="ag-desk" src="agent-home.webp" width="1600" height="1000" alt="An agent's website, with the headline Los Angeles, house by house over a photo of a garden looking out at the city lights at dusk">
+        <img class="ag-phone" src="today-phone.webp" width="600" height="1298" alt="The agent's day on a phone: three people to reach out to, two drafts waiting for a yes and a listing appointment at 2:00">
       </figure>
     </div>
   </section>
@@ -199,71 +211,92 @@ section{scroll-margin-top:72px}
   <section class="band ag-problem" aria-labelledby="problem-h">
     <div class="wrap">
       <div class="prose">
-        <h2 id="problem-h">This market asks more of you.</h2>
-        <p>Homes are sitting. Prices are getting cut. Sellers are nervous, and they ask harder questions, before they sign and every week after.</p>
-        <p>When a house sold in a weekend, nobody asked what the agent was doing. Now they do. And before you ever sit down, they've looked you up: Google, Zillow, your Instagram, your last listing.</p>
-        <p>You're good at this job. Your clients love you. But online you look like everyone else. Your brokerage site is generic, your Zillow profile is half-finished, your Google profile has old photos and your Instagram is inconsistent.</p>
-        <p>So at the kitchen table, the seller can't see why you're worth your commission. You talk harder. Discount more. Hope referrals carry you.</p>
-        <p>That isn't a talent problem. Your care and your skill aren't reaching the seller, because nothing is carrying them there.</p>
+        <h2 id="problem-h">You're good at this job. Everything around it eats the day.</h2>
+        <p>Your clients love you. You can walk into a house and know what it needs.</p>
+        <p>Then there's the rest. The person you meant to call back. The past client you haven't talked to in a year. The same address typed into one place after another. The tools you pay for and never open. The post you'll get to on Sunday night.</p>
+        <p>And every week somebody hands you another app, another AI, another thing you should be doing.</p>
+        <p>That isn't a talent problem. Your care and your skill are getting stuck on the way to the people they're meant for.</p>
         <p class="ag-turn">The best agents aren't working harder. They're better equipped.</p>
       </div>
     </div>
   </section>
 
-  <section id="kit" class="band ag-kit" aria-labelledby="kit-h">
+  <section id="stuck" class="quote ag-how ag-race" aria-labelledby="stuck-h">
     <div class="wrap">
-      <div class="work-head"><h2 id="kit-h">Walk into every listing appointment with more to show.</h2><p class="ag-lede">The sentence you get to say: "I don't want to just tell you how I'd market your home. Let me show you." Then you open it, before they've signed anything.</p></div>
-      <img src="/agents/listing-kit.webp" width="2400" height="1500" alt="A tablet showing a listing website for a sample house, next to a marketing plan, a sample weekly seller report and a net estimate with a home prep checklist" loading="lazy">
+      <div>
+        <h2 id="stuck-h">Where does it get stuck?</h2>
+        <p class="ag-lede" style="margin-top:14px">Your business runs through four places. When it slows down, one of them is usually holding up the rest. We find that one and start there.</p>
+      </div>
+      <ol class="ag-steps">
+        <li><span aria-hidden="true">R</span><h3>Reach</h3><p>Do enough people know you, and know what you do?</p><p>Your website, your profiles, your posts and video.</p></li>
+        <li><span aria-hidden="true">A</span><h3>Acquire</h3><p>When somebody raises their hand, what happens next?</p><p>One list of people, replies drafted, a reminder of who to call today.</p></li>
+        <li><span aria-hidden="true">C</span><h3>Convert</h3><p>When you sit down together, can they see why it should be you?</p><p>A presentation that shows your work and your plan for their house.</p></li>
+        <li><span aria-hidden="true">E</span><h3>Expand</h3><p>After closing, do they hear from you again?</p><p>Check-ins, anniversaries, reviews and referrals that don't depend on your memory.</p></li>
+      </ol>
+      <p class="ag-turn">Sometimes all four are fine, and the thing holding you up is your own hours.</p>
+    </div>
+  </section>
+
+  <section id="day" class="band ag-kit" aria-labelledby="day-h">
+    <div class="wrap">
+      <div class="work-head"><h2 id="day-h">Get your day back.</h2><p class="ag-lede">First we make the way you work simpler: what to stop doing, what to stop paying for, what belongs in one place. Then AI takes on the repetitive parts, in the tools you already use, and waits for your yes.</p></div>
+      <picture>
+        <source media="(max-width:600px)" srcset="/agents/your-day-phone.webp" width="1200" height="1812">
+        <img src="/agents/your-day.webp" width="2400" height="1220" alt="An agent's morning on a tablet: people to reach out to, drafts waiting for a yes and the calendar. Next to it, a drafted text to a past client, the steps for listing a home with who does each one, and a one-page plan" loading="lazy">
+      </picture>
       <ul class="ag-kit-caps">
-        <li><h3>A home like theirs</h3><p>The website you built for your last listing, and how it did. Theirs is ready the day the photos are.</p></li>
-        <li><h3>Your marketing plan</h3><p>How the home will be presented, launched and followed up, week by week.</p></li>
-        <li><h3>The weekly report</h3><p>What the seller will get every week: visits, inquiries and showing requests.</p></li>
-        <li><h3>Something to keep</h3><p>A net estimate and a home prep checklist they hold on to after you leave.</p></li>
-      </ul>
-      <p class="ag-kit-link"><a class="btn btn-solid" href="/agents/sample-report/">See a sample weekly report</a></p>
-    </div>
-  </section>
-
-  <section class="band" aria-labelledby="change-h">
-    <div class="wrap">
-      <div class="work-head"><h2 id="change-h">What changes for your sellers, and for you.</h2></div>
-      <ul class="ag-points">
-        <li><h3>The seller sees the work, not a promise.</h3><p>You walk in with your past listings, your plan for their house and the report they'll get.</p></li>
-        <li><h3>Your seller never has to wonder.</h3><p>Every week they see where their home is being seen, who's asking about it and what you're doing next.</p></li>
-        <li><h3>You're the same agent everywhere they check.</h3><p>Your site, Google, Zillow, LinkedIn, Facebook and Instagram tell one story, in your voice.</p></li>
-        <li><h3>You stop being the marketing department.</h3><p>I build it and keep it running. You spend your hours with clients, not with software.</p></li>
+        <li><h3>Who to call today</h3><p>A short list each morning, and the reason for each name.</p></li>
+        <li><h3>Drafts, ready to read</h3><p>Follow-ups, check-ins and seller updates in your voice. You send them.</p></li>
+        <li><h3>Your way, written down</h3><p>How you take a listing, step by step, so an assistant can do their part the way you would.</p></li>
+        <li><h3>A plan on one page</h3><p>What to simplify, what to cut and what to set up first.</p></li>
       </ul>
     </div>
   </section>
 
-  <section id="campaign" class="band ag-kit" aria-labelledby="campaign-h">
+  <section id="everywhere" class="band" style="padding-top:0" aria-labelledby="everywhere-h">
     <div class="wrap">
-      <div class="work-head"><h2 id="campaign-h">Enter the house once.</h2><p class="ag-lede">The address, the details, the photos, the story. That becomes the one source of truth for the house. The listing site, the posts, the email, the open house page and the seller's report all draw from it, so you never enter the same details a dozen times. I connect the ChatGPT or Claude you already use, so you can say, "Build me the marketing for this house," and it comes back in your voice, ready for you to approve.</p></div>
-      <img src="/agents/listing-campaign.webp" width="2400" height="1500" alt="A listing website in the center, surrounded by what it becomes: two social posts, an email to the agent's sphere, a QR code, an open house sign-in page and a sample weekly seller report" loading="lazy">
-    </div>
-  </section>
-
-  <section id="everywhere" class="band" aria-labelledby="everywhere-h">
-    <div class="wrap">
-      <div class="work-head"><h2 id="everywhere-h">They look you up before they call.</h2><p class="ag-lede">So your story, photo and bio are written once, then matched on every profile, and nothing a seller finds contradicts anything else. Google stays connected. Some profiles only you can edit, so I write the exact photo, bio and links for each one and walk you through pasting them once. After that they match, and they stay yours.</p></div>
+      <div class="work-head"><h2 id="everywhere-h">Be the same agent everywhere people look.</h2><p class="ag-lede">They look you up before they call. Your story, photo and bio are written once and matched on every profile, so everything they find sounds like you.</p></div>
       <ul class="roles">
-        <li><div><h3>Your website</h3></div><p>Home base, on your own domain. Your listings, your neighborhoods and your story.</p></li>
+        <li><div><h3>Your website</h3></div><p>Home base, on your own domain. Your listings, your neighborhoods and your story. Change it from your phone, or by asking the ChatGPT or Claude you already use.</p></li>
         <li><div><h3>Google</h3></div><p>Your Business Profile kept current, with your reviews brought onto your site and new listings posted.</p></li>
         <li><div><h3>Zillow and Realtor.com</h3></div><p>The same photo and bio as everywhere else, ready for you to paste in.</p></li>
-        <li><div><h3>LinkedIn, Facebook and Instagram</h3></div><p>Profiles that tell the same story, and posts for every listing, review and market update, ready for you to approve.</p></li>
+        <li><div><h3>LinkedIn, Facebook and Instagram</h3></div><p>Profiles that tell the same story, and posts ready for you to approve.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="listing" class="band ag-kit" style="padding-top:0" aria-labelledby="listing-h">
+    <div class="wrap">
+      <div class="work-head"><h2 id="listing-h">Win the listing, then market it in one look.</h2><p class="ag-lede">The listing website, the posts, the email, the flyer and the seller's report, all designed together in your brand. Enter the address, the details and the photos once, and every piece draws from them.</p></div>
+      <img src="/agents/listing-campaign.webp" width="2400" height="1500" alt="A listing website in the center, surrounded by what it becomes: two social posts, an email to the agent's sphere, a QR code, an open house sign-in page and a sample weekly seller report" loading="lazy">
+      <div class="ag-row">
+        <img src="/agents/listing-kit.webp" width="2400" height="1500" alt="A tablet showing a listing website for a sample house, next to a marketing plan, a sample weekly seller report and a net estimate with a home prep checklist" loading="lazy">
+        <div><h3>Bring it to the appointment.</h3><p>"I don't want to just tell you how I'd market your home. Let me show you." Then you open it, before they've signed anything.</p><p class="ag-kit-link"><a class="btn btn-solid" href="/agents/sample-report/">See a sample seller report</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="whole" class="band" style="padding-top:0" aria-labelledby="whole-h">
+    <div class="wrap">
+      <div class="work-head"><h2 id="whole-h">Or bring the whole business together.</h2><p class="ag-lede">For agents with an assistant, a team or more going on than one person can hold.</p></div>
+      <ul class="ag-points">
+        <li><h3>One place to run it from.</h3><p>Your listings, your people, your open houses and who's doing what. Change a price once and it changes where it shows.</p></li>
+        <li><h3>Content that keeps going.</h3><p>Photos and video go in. Captions and posts come out as drafts, for you or your assistant to approve.</p></li>
+        <li><h3>A team that works the same way.</h3><p>Each job written down on one page, and a clear path for every new agent who joins.</p></li>
+        <li><h3>Practice before it counts.</h3><p>A practice partner you talk to out loud, for the conversations you'd rather not have for the first time at the kitchen table.</p></li>
       </ul>
     </div>
   </section>
 
   <section id="build" class="band ag-build" aria-labelledby="build-h">
     <div class="wrap">
-      <div class="work-head"><h2 id="build-h">What I build, and what it takes.</h2><p class="ag-lede">These are options, not a package. I start by learning how you work, then build what will serve you best. Most agents start with their site and what they bring to the listing appointment. From there we add listing sites, the weekly report and matching profiles.</p></div>
+      <div class="work-head"><h2 id="build-h">What it takes.</h2></div>
       <ul class="roles ag-more">
-        <li><div><h3>What does it cost?</h3></div><p>A one-time setup, quoted after we talk. You have the number before any work starts, and nothing starts until you say yes.</p></li>
-        <li><div><h3>I already have a site.</h3></div><p>Keep your domain. I rebuild what sellers see and connect what you already use. If what you have already does this, I'll tell you.</p></li>
-        <li><div><h3>How much of my time?</h3></div><p>One conversation to start. Then you connect your accounts, paste a few things where I show you and approve every page before it goes live.</p></li>
-        <li><div><h3>Is it mine?</h3></div><p>Yes. It lives on your own domain and goes with you if you change brokerages. Every word is checked against Fair Housing rules before anything goes live.</p></li>
-        <li><div><h3>And after launch?</h3></div><p>I keep it running, help you use it and add to it as your business changes. I'm a phone call away.</p></li>
+        <li><div><h3>Where do we start?</h3></div><p>With the one thing that would help you most. It could be your follow-up, your website or your next listing.</p></li>
+        <li><div><h3>What does it cost?</h3></div><p>It depends on what you need, so I give you a price after we talk. You have the number before any work starts, and nothing starts until you say yes.</p></li>
+        <li><div><h3>I already have a site and tools.</h3></div><p>Keep what works. I connect what I can, and tell you what you could stop paying for.</p></li>
+        <li><div><h3>How much of my time?</h3></div><p>One conversation to start. After that you connect your accounts, show me how you do things and approve what I build.</p></li>
+        <li><div><h3>Is it mine?</h3></div><p>Yes. Your website lives on your own domain and goes with you if you change brokerages. Every word on it is checked against Fair Housing rules before it goes live.</p></li>
       </ul>
     </div>
   </section>
@@ -272,10 +305,10 @@ section{scroll-margin-top:72px}
     <div class="wrap">
       <h2 id="how-h">How it works</h2>
       <ol class="ag-steps">
-        <li><span>1</span><h3>We talk.</h3><p>I learn how you work, what you need and where you want to grow. Then we choose what fits.</p></li>
-        <li><span>2</span><h3>I build it.</h3><p>Only what will serve you, built around how you already work.</p></li>
-        <li><span>3</span><h3>You approve it.</h3><p>Nothing goes live until you've seen every page and said yes.</p></li>
-        <li><span>4</span><h3>It goes live.</h3><p>On your own domain. Every new listing gets its own site and launch kit after that.</p></li>
+        <li><span>1</span><h3>We talk.</h3><p>What you want, how you work now and what gets in the way.</p></li>
+        <li><span>2</span><h3>We find the stuck place.</h3><p>You get a plan on one page: what to simplify, what to cut and what to build first.</p></li>
+        <li><span>3</span><h3>I build it.</h3><p>Around the way you already work. You see it and say yes before anything goes live.</p></li>
+        <li><span>4</span><h3>We make it stick.</h3><p>You use it for real. I fix what doesn't fit, and then we go on to the next one.</p></li>
       </ol>
     </div>
   </section>
@@ -287,24 +320,25 @@ section{scroll-margin-top:72px}
       </figure>
       <div class="prose">
         <h2 id="why-h">Why I'm doing this</h2>
-        <p>For twenty years I've been inside more than ten thousand homes as they went to market, in Los Angeles, Austin and New England. The work was never only to make a house look good. It was to help the house sell, and to help the agent and the homeowner succeed. I've watched what sellers notice and what wins the next listing.</p>
-        <p>The house is the center of everything, and everything I build starts there. Now I'm an agent in New Hampshire too, and I build the platform these sites run on. I work with agents anywhere, mostly by phone, text and video, and you work with me directly.</p>
+        <p>For twenty years I've been inside more than ten thousand homes as they went to market, in Los Angeles, Austin and New England. The work was never only to make a house look good. It was to help the house sell, and to help the agent and the homeowner succeed. I've watched what sellers notice, what wins the next listing and what wears good agents out.</p>
+        <p>Now I'm an agent in New Hampshire too, so I see it from your side. I'm building the tools I'd want for myself, and you work with me directly, wherever you are.</p>
       </div>
     </div>
   </section>
 
   <section id="contact" class="contact" aria-labelledby="contact-h">
     <div class="wrap">
-      <h2 id="contact-h">Start with one listing.</h2>
-      <p>Add one of your listings, past or current. In a few minutes you'll have its website, posts, images and a flyer, a sample of the weekly seller report, and a playground to change the look. If it's useful, we talk about building the rest.</p>
-      <a class="mail" href="mailto:michaelamcnamara@gmail.com?subject=A%20listing">michaelamcnamara@gmail.com</a>
+      <h2 id="contact-h">Tell me what's slowing you down.</h2>
+      <p>One thing is enough. Text me, call me or answer a few questions, and I'll tell you where I'd start.</p>
+      <a class="mail" href="mailto:michaelamcnamara@gmail.com?subject=What%27s%20slowing%20me%20down">michaelamcnamara@gmail.com</a>
       <a class="mail" href="tel:+13105695557">310-569-5557</a>
       <div class="actions">
-        <a class="btn btn-solid" href="https://thishouse.io/try">Add a listing</a>
-        <a class="btn btn-line" href="sms:+13105695557">Text me</a>
+        <a class="btn btn-solid" href="sms:+13105695557">Text me</a>
         <a class="btn btn-line" href="tel:+13105695557">Call me</a>
+        <a class="btn btn-line" href="https://thishouse.io/how-you-work">Answer a few questions</a>
       </div>
-      <p class="ag-diy">Built on <a href="https://thishouse.io/">ThisHouse</a>.</p>
+      <p class="ag-diy">Have a listing? <a href="https://thishouse.io/try">Add it and see its website, posts and flyer</a>.</p>
+      <p class="ag-diy" style="margin-top:0">Built on <a href="https://thishouse.io/">ThisHouse</a>.</p>
     </div>
   </section>
 </main>
